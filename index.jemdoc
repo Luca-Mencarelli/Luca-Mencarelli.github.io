@@ -30,7 +30,7 @@ Finally, I have been a Postdoctoral fellow at [https://uma.ensta-paris.fr/ UMA, 
 
 Discrete Optimization, ENSTA Paris, Palaiseau (France) for the academic year 2022-2023
 
-Operations Research, University of Pisa, Pisa (Italy) for the academic years 2023-2024, 2024-2025, and 2025-2026
+Operations Research, University of Pisa, Pisa (Italy) for the academic years 2023-2024, 2024-2025, 2025-2026, and 2026-2027
 
 == Research
 My research interests include: 
@@ -42,17 +42,20 @@ My research interests include:
 #[research.html Find out more].
 === List of Publications 
 . G. Lanza, L. Mencarelli. Continuous-Time Scheduled Service Network Design with Piecewise Linear Costs. AIRO-ODS 2025 (accepted), 2025.
-. D. Fioriti, A. Pampado, C. Scarpelli, G. Pasini, G. Lutzemberger, S. Barsali, D. Poli, D. Meoli, L. Mencarelli, A. Frangioni. Enhancing Energy System Modelling with advanced mathematical decomposition techniques: feasibility of coupling SMS++ and PyPSA, IEEE EEEIC 2025 (accepted), 2025
-. L. Mencarelli, J. Floquet. Decomposition-based heuristic approaches for the satellite constellation design problem. Engineering Optimization (accepted), 2024.
-. A. Frangioni, L. Galli, L. Mencarelli. Delay Constrained Routing: the Multi-Flow Single-Path Case. AIRO-ODS 2024 (accepted), 2024.
+. D. Fioriti, A. Pampado, C. Scarpelli, G. Pasini, G. Lutzemberger, S. Barsali, D. Poli, D. Meoli, L. Mencarelli, A. Frangioni. Enhancing Energy System Modeling with advanced mathematical decomposition techniques: feasibility of coupling SMS++ and PyPSA, IEEE EEEIC, 2025
+. L. Mencarelli, J. Floquet. Decomposition-based heuristic approaches for the satellite constellation
+design problem. Engineering Optimization, 57 (11), pp. 3327–3343, 2025.
+. A. Frangioni, L. Galli, L. Mencarelli. Delay Constrained Routing: the Multi-Flow Single-Path
+Case. Operations Research: Closing the Gap Between Research and Practice, AIRO Series
+15, pp. 61–71, Springer, Cham, 2025.
 . L. Mencarelli. MWU 2.0 with Approximation Guarantee for the Distance Geometry Problem. Optimization and Decision Science: Operations Research, Inclusion and Equity, AIRO Series 9, pp. 71–81, Springer, Cham, 2023.
-. L. Mencarelli, J. Floquet, F. Georges. Matheuristics approaches for the satellite constellation design problem. Optimization and Engineering, pp. 1-17, 2023.
-. L. Mencarelli, J. Floquet, F. Georges, D. Grenier. Mixed Integer (Non)Linear Approaches for the Satellite Constellation Design Problem. Optimization and Engineering, pp. 1-22, 2022.
+. L.Mencarelli, J.Floquet, F.Georges. Matheuristics Approaches for the Satellite Constellation Design Problem. Optimization and Engineering, Optimization and Engineering 25 (2), pp. 1051–1067, 2024.
+. L. Mencarelli, J. Floquet, F. Georges, D. Grenier. Mixed Integer (Non)Linear Approaches for the Satellite Constellation Design Problem. Optimization and Engineering, 24 (4), pp. 2299–2320, 2023.
 . L. Mencarelli, A. Pagot. A Mixed Integer Nonlinear Approach for the Automated Superstructure Generation Problem. Computer Aided Chemical Engineering, 40, pp. 727–732, 2020.
 . P. Duch{{&ecirc;}}ne, L. Mencarelli, and A. Pagot. Optimization Approaches to the Integrated System of Catalytic Reforming and Isomerization Processes in Petroleum Refinery. Computers & Chemical Engineering, 141, 2020.
 . L. Mencarelli, Q. Chen, A. Pagot, and I.E. Grossmann. A Review on Superstructure Optimization Approaches in Process System Engineering. Computers & Chemical Engineering, 136, 2020.
 . L. Mencarelli, A. Pagot, and P. Duch{{&ecirc;}}ne. Surrogate-based Modeling Techniques with Application to Catalytic Reforming and Isomerization Processes. Computers & Chemical Engineering, 135, 2020.
-. L. Mencarelli, and C. D{{&rsquo;}}Ambrosio. Complex Portfolio Selection via Convex Mixed-Integer Quadratic Programming: A Survey. International Transactions in Operational Research, 26(2), pp. 389-414, 2019.
+. L. Mencarelli and C. D{{&rsquo;}}Ambrosio. Complex Portfolio Selection via Convex Mixed-Integer Quadratic Programming: A Survey. International Transactions in Operational Research, 26(2), pp. 389-414, 2019.
 . L. Mencarelli. The Multiplicative Weights Update Algorithm for Mixed Integer NonLinear Programming: Theory, Applications, and Limitations. A Quarterly Journal of Operations Research, 16(3), pp. 341-342, 2018.
 . C. D{{&rsquo;}}Ambrosio, S. Martello, and L. Mencarelli. Relaxations and Heuristics for the General Multiple Non-linear Knapsack Problem. Computer & Operations Research, 93, pp. 79-89, 2018.
 . L. Mencarelli, Y. Sahraoui, and L. Liberti. A Multiplicative Weights Update Algorithm for MINLP. EURO Journal of Computational Optimization, 5 (1-2), pp. 31-86, 2017.
